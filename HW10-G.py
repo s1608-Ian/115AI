@@ -29,11 +29,11 @@ n = int(input())
 for _ in range(n):
   cmd = input().split()
   if cmd == "add":
-    name = cmd[1]
-    price = int(cmd[2])
+    name = cmd[2]
+    price = int(cmd[5])
     cart.add_item(Item(name, price))
   elif cmd == "remove":
-    item_name = cmd[1]
+    item_name = cmd[2]
     cart.remove_item(item_name)
   elif cmd == "total":
     print(f"Total: {cart.get_total()}")
