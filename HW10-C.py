@@ -17,18 +17,16 @@ class Account:
     return self.balance
 
 
-# 第一行輸入帳號與初始餘額
 acc_num, init_bal = input().split()
 account = Account(acc_num, int(init_bal))
 
-# 第二行讀取指令筆數 N
 n = int(input())
 for _ in range(n):
   cmd = input().split()
   if cmd == "deposit":
-    account.deposit(int(cmd[1]))
+    account.deposit(int(cmd[2]))
   elif cmd == "withdraw":
-    amount = int(cmd[1])
+    amount = int(cmd[2])
     if account.withdraw(amount):
       print("Success")
     else:
